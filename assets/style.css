@@ -99,6 +99,7 @@ a:hover {
   height: 168px;
   margin: 0 auto 22px;
   border-radius: 50%;
+  object-fit: cover;
   box-shadow: 0 10px 28px rgba(39, 83, 105, 0.13);
 }
 
