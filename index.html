@@ -37,8 +37,9 @@
         </nav>
 
         <div class="interest-block" aria-label="Research interests">
-          <span>ML · Financial-Market Style Drift</span>
-          <span>NCO &amp; Approximation · kDTSP</span>
+          <span>ML</span>
+          <span>Neural Combinatorial Optimization</span>
+          <span>Approximation Algorithms</span>
         </div>
       </div>
     </aside>
@@ -53,9 +54,14 @@
           <strong>Zhejiang University</strong>, advised by
           <a href="https://person.zju.edu.cn/en/zgc" target="_blank" rel="noopener noreferrer">Prof. Guochuan Zhang</a>
           in the <a href="https://www.algo-door.com/" target="_blank" rel="noopener noreferrer">Theory Group</a>.
-          My research focuses on two directions: machine learning under style drift
-          in financial markets, and neural combinatorial optimization with
-          approximation algorithms for kDTSP.
+        </p>
+        <p>
+          Recently, I have been particularly interested in two directions. The first
+          is how machine-learning models can adapt to style drift in financial
+          markets, especially when relationships between features and returns evolve
+          over time. The second is neural combinatorial optimization and approximation
+          algorithms for kDTSP, with an emphasis on learning transferable structures
+          while preserving exact feasibility.
         </p>
       </section>
 
@@ -116,37 +122,54 @@
       </section>
 
       <section class="section" aria-labelledby="research-heading">
-        <h2 id="research-heading"><span aria-hidden="true">🧭</span> Research Focus</h2>
+        <h2 id="research-heading"><span aria-hidden="true">🧭</span> Selected Research</h2>
         <div class="research-list">
           <article class="research-item">
             <div class="research-title-row">
-              <h3>Machine Learning under Financial-Market Style Drift</h3>
-              <span class="status">ML</span>
+              <h3>Task Construction for Non-stationary Financial Markets</h3>
+              <span class="status">Ongoing</span>
             </div>
             <p>
-              I study machine-learning models when relationships among features,
-              cross-sectional structure, and returns evolve rather than remain
-              stationary. My focus is on task construction, adaptation mechanisms,
-              and out-of-sample evaluation protocols that help models respond to
-              changing market styles without relying on hindsight-defined regimes.
+              I study how training tasks and adaptation sets should be constructed
+              when market evolution is continuous, multi-scale, and difficult to
+              partition into stable calendar regimes without hindsight.
             </p>
           </article>
 
           <article class="research-item">
             <div class="research-title-row">
-              <h3>NCO &amp; Approximation Algorithms for kDTSP</h3>
-              <span class="status">NCO &amp; Approximation</span>
+              <h3>Persistent Directed Information Flow for Stock Forecasting</h3>
+              <span class="status">Manuscript under review</span>
             </div>
             <p>
-              I study neural combinatorial optimization and approximation algorithms
-              for kDTSP, with an emphasis on learning transferable global structures
-              while preserving exact feasibility. I am interested in combining
-              learned ordering or decomposition policies with classical algorithmic
-              ideas to produce executable solutions that generalize across instance
-              distributions.
+              A cross-stock forecasting framework that models information
+              transmission as asymmetric: each stock can play distinct sender and
+              receiver roles rather than being linked only through symmetric
+              correlation. It combines stock-specific temporal dynamics with a
+              persistent cross-stock information-flow state carried across trading
+              days, aiming to retain durable transmission patterns while filtering
+              out short-lived market co-movement.
+            </p>
+          </article>
+
+          <article class="research-item">
+            <div class="research-title-row">
+              <h3>Learning Global Orders for Capacity-Constrained Routing</h3>
+              <span class="status">Manuscript under review</span>
+            </div>
+            <p>
+              A generate–compile–refine framework for capacity-constrained routing.
+              It first learns a global cyclic service order as a compact structural
+              prior, compiles that order into executable routes satisfying exact
+              capacity and service-once constraints, and then refines the compiled
+              solution without discarding its global organization. This separates
+              learning combinatorial structure from enforcing feasibility, so the
+              model produces directly usable routes instead of relying on ad hoc
+              constraint repair.
             </p>
           </article>
         </div>
+        <p class="note">Research manuscripts are not linked publicly during double-blind review.</p>
       </section>
 
       <section class="section" aria-labelledby="publication-heading">
