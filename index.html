@@ -1,172 +1,233 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="Jiajun He — M.S. student at Zhejiang University and quantitative researcher working on learning under market non-stationarity and combinatorial optimization." />
-  <meta name="author" content="Jiajun He" />
-  <meta name="theme-color" content="#ffffff" />
-
-  <title>Jiajun He — Homepage</title>
-  <link rel="icon" href="assets/avatar.jpg" type="image/jpeg" />
-  <link rel="stylesheet" href="assets/style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8f3">
+  <meta name="author" content="Jiajun He">
+  <meta name="description" content="Jiajun He is an M.S. student in the College of Computer Science and Technology at Zhejiang University. His research spans learning theory, interpretable models for changing financial markets, and approximation algorithms.">
+  <title>Jiajun He · Research</title>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      if (localStorage.getItem('jh-appearance') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {}
+  </script>
+  <link rel="icon" type="image/jpeg" href="assets/portrait.jpg">
+  <link rel="stylesheet" href="assets/style.css?v=2">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <header class="masthead">
-    <div class="masthead-inner">
-      <a class="home-link" href="#about-me">Homepage</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead" id="top">
+    <div class="topbar wrap">
+      <nav class="topnav" aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#background">Background</a>
+      </nav>
+      <button type="button" class="theme-switch" id="theme-switch" aria-label="Switch to dark mode">
+        <span class="theme-glyph" aria-hidden="true"></span><span id="theme-label">Dark</span>
+      </button>
     </div>
   </header>
-
-  <div class="site-shell">
-    <aside class="profile" aria-label="Profile">
-      <div class="profile-card">
-        <img class="avatar" src="assets/avatar.jpg" alt="Jiajun He avatar" width="175" height="175" />
-        <h1>Jiajun He</h1>
-
-        <ul class="contact-list" aria-label="Contact information">
-          <li>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z"/><circle cx="12" cy="9" r="2.4"/></svg>
-            <span>Shanghai, China</span>
-          </li>
-          <li>
-            <a href="mailto:jiajunhe@zju.edu.cn" aria-label="Email Jiajun He">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.75 5.75h16.5v12.5H3.75z"/><path d="m4.5 7 7.5 5.75L19.5 7"/></svg>
-              Email
-            </a>
-          </li>
-          <li>
-            <a href="https://github.com/jiajhe" target="_blank" rel="noopener noreferrer" aria-label="Jiajun He on GitHub">
-              <svg class="github-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.75a9.25 9.25 0 0 0-2.93 18.03c.46.09.63-.2.63-.45v-1.62c-2.57.56-3.11-1.09-3.11-1.09-.42-1.07-1.03-1.36-1.03-1.36-.84-.58.06-.57.06-.57.93.07 1.42.96 1.42.96.83 1.42 2.17 1.01 2.7.77.08-.6.32-1.01.59-1.24-2.05-.23-4.21-1.03-4.21-4.57 0-1.01.36-1.84.96-2.49-.1-.23-.42-1.18.09-2.46 0 0 .78-.25 2.54.95A8.8 8.8 0 0 1 12 7.25a8.8 8.8 0 0 1 2.31.31c1.76-1.2 2.54-.95 2.54-.95.51 1.28.19 2.23.09 2.46.6.65.96 1.48.96 2.49 0 3.55-2.16 4.33-4.22 4.56.33.29.63.86.63 1.74v2.47c0 .25.17.54.64.45A9.25 9.25 0 0 0 12 2.75Z"/></svg>
-              GitHub
-            </a>
-          </li>
-        </ul>
+  <main class="wrap" id="main">
+    <section id="about-me" class="hero" aria-labelledby="name">
+      <div class="identity">
+        <h1 id="name">Jiajun He <span lang="zh-CN">何家骏</span></h1>
+        <p class="affiliation">M.S. student in the College of Computer Science and Technology at Zhejiang University</p>
       </div>
-    </aside>
+      <p class="bio">I began my research in theoretical computer science, studying approximation algorithms for variants of the traveling salesman problem. My current work draws on learning theory to understand which predictive relationships persist as financial markets change and to build interpretable models of stock returns. I am advised by <a href="https://person.zju.edu.cn/en/zgc">Prof. Guochuan Zhang</a> in the <a href="https://www.algo-door.com/">Theory Group</a> at Zhejiang University.</p>
+      <figure class="portrayal">
+        <img src="assets/portrait.jpg" width="430" height="430" alt="Jiajun He’s black-and-white illustrated avatar">
+        <figcaption>Shanghai, China</figcaption>
+      </figure>
+      <div class="contact" aria-label="Contact links">
+        <a href="mailto:jiajunhe@zju.edu.cn">Email <span class="external" aria-hidden="true">↗</span></a>
+        <a href="https://github.com/jiajhe">GitHub <span class="external" aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/jiajunhe/" rel="me">LinkedIn <span class="external" aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <nav class="topics" aria-label="Featured research directions">
+      <a href="#market-adaptation">Learning theory <span aria-hidden="true">↓</span></a>
+      <a href="#drift-project">Machine learning for finance <span aria-hidden="true">↓</span></a>
+      <a href="#routing-paper">Approximation algorithms <span aria-hidden="true">↓</span></a>
+    </nav>
 
-    <main id="main" class="content" tabindex="-1">
-      <section id="about-me" class="section" aria-labelledby="about-heading">
-        <h2 id="about-heading"><span aria-hidden="true">💬</span> About Me</h2>
-        <ul>
-          <li>
-            I am an M.S. student at the College of Computer Science and Technology,
-            <strong>Zhejiang University</strong>, advised by
-            <a href="https://person.zju.edu.cn/en/zgc" target="_blank" rel="noopener noreferrer">Prof. Guochuan Zhang</a>
-            in the <a href="https://www.algo-door.com/" target="_blank" rel="noopener noreferrer">Theory Group</a>.
-            My research interests lie at the intersection of machine learning,
-            quantitative finance, and theoretical computer science.
-          </li>
-          <li>
-            I am particularly interested in learning and decision-making under changing
-            environments. My current research focuses on machine learning for financial
-            markets, including distribution shift, adaptation, and information dynamics
-            across assets. I also study approximation and learning-based algorithms for
-            combinatorial optimization problems.
-          </li>
-        </ul>
-      </section>
+    <section class="section" id="research" aria-labelledby="research-title">
+      <div class="section-head">
+        <h2 id="research-title">Research</h2>
+        <nav class="views" aria-label="Research views">
+          <a href="#selected" id="selected" data-view="selected" aria-current="true">Selected</a>
+          <a href="#publications" id="publications" data-view="publications">Publications</a>
+          <a href="#projects" id="projects" data-view="projects">Projects</a>
+        </nav>
+      </div>
 
-      <section class="section" aria-labelledby="research-heading">
-        <h2 id="research-heading"><span aria-hidden="true">🧭</span> Selected Research</h2>
-        <ul class="research-list">
-          <li>
-            <strong>Persistent Directed Information Flow for Stock Forecasting</strong>
-            <span class="status">(Manuscript under review)</span><br />
-            A cross-stock forecasting framework that captures persistent, asymmetric
-            information flow by separating sender and receiver roles.
-          </li>
-          <li>
-            <strong>Learning Global Orders for Capacity-Constrained Routing</strong>
-            <span class="status">(Manuscript under review)</span><br />
-            A generate–compile–refine framework that learns global service orders and
-            converts them into feasible capacity-constrained routes.
-          </li>
-          <li>
-            <strong>Learning under Market Non-stationarity</strong>
-            <span class="status">(Ongoing)</span><br />
-            I study how predictive models can remain reliable as financial markets
-            evolve across multiple time scales and undergo distribution shifts.
-          </li>
-        </ul>
-        <p class="note">Research manuscripts are not linked publicly during double-blind review.</p>
-      </section>
+      <article class="work-item" data-group="projects" data-featured id="drift-project">
+        <div class="copy">
+          <p class="meta">2026 · Interactive research project</p>
+          <h3><a href="https://www.hyperflow.uk/marketflow/">MarketFlow</a></h3>
+          <p class="authors"><strong>Jiajun He</strong><sup>*</sup>, Cong Ding<sup>*</sup>, <a href="https://10eit.github.io/">Yanlin Fu</a> <span class="credit">* Equal contribution on DRIFT</span></p>
+          <p class="summary">Explore how signals travel between stocks in our DRIFT forecasting model. Follow a stock’s upstream links on the star map or replay a shock across trading days.</p>
+          <p class="recognition">Bronze at the <a href="https://challenge.timenet.ai/">TimeNet Hackathon</a> · Supported by Google Cloud and AWS.</p>
+          <div class="resources">
+            <a href="https://www.hyperflow.uk/marketflow/">Open MarketFlow <span class="external" aria-hidden="true">↗</span></a>
+            <a href="https://www.hyperflow.uk/">HyperFlow <span class="external" aria-hidden="true">↗</span></a>
+            <a href="https://github.com/jiajhe/DRIFT" title="Directed Role-Factorized Information Flow over Time for Stock Return Forecasting">DRIFT code <span class="external" aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <a class="art" id="open-drift-film" href="https://www.hyperflow.uk/DRIFT.mp4" aria-label="Play HyperFlow’s DRIFT overview video, 1 minute 3 seconds">
+          <figure>
+            <div class="art-window film-window"><img src="assets/drift-poster.webp" alt="Official DRIFT video cover with the questions “Who sends a signal? Who receives it?” above a chart."></div>
+            <figcaption><span class="play-label">DRIFT overview</span><span>1:03</span></figcaption>
+          </figure>
+        </a>
+      </article>
 
-      <section class="section" aria-labelledby="experience-heading">
-        <h2 id="experience-heading"><span aria-hidden="true">💻</span> Experience</h2>
-        <ul>
-          <li>
-            <em>2026.06 — Present</em>: Quantitative Research Intern,
-            <a href="https://mxifund.com/en" target="_blank" rel="noopener noreferrer">Mengxi Investment</a>.
-            Research on robust cross-sectional stock prediction under market
-            non-stationarity, using meta-learning, domain generalization, and systematic
-            factor diagnostics.
-          </li>
-        </ul>
-      </section>
+      <article class="work-item" data-group="publications" data-featured id="routing-paper">
+        <div class="copy">
+          <p class="meta">2026 · arXiv preprint</p>
+          <h3><a href="https://arxiv.org/abs/2611.40818">A Better Approximation Algorithm for <i>k</i>-Delivery Traveling Salesman Problem</a></h3>
+          <p class="authors"><strong>Jiajun He</strong>, Guochuan Zhang</p>
+          <p class="summary">We give a <strong>4-approximation</strong> for the metric <i>k</i>-delivery TSP, improving the factor-5 benchmark set <strong>28 years earlier</strong> by <a href="https://doi.org/10.1145/276698.276786">Charikar et al. (STOC 1998)</a>.</p>
+          <div class="resources"><a href="https://arxiv.org/abs/2611.40818">arXiv <span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="art" href="https://arxiv.org/pdf/2611.40818#page=7" aria-label="Open Figure 3 on page 7 of the k-delivery TSP paper">
+          <figure>
+            <div class="art-window paper-window"><img src="assets/k-delivery-figure-3.png" alt="The paper’s tree of cycles, with arrows marking service order and round trips between cycles."></div>
+            <figcaption>Fig. 3 · Tree of cycles <span aria-hidden="true">↗</span></figcaption>
+          </figure>
+        </a>
+      </article>
 
-      <section class="section" aria-labelledby="publications-heading">
-        <h2 id="publications-heading"><span aria-hidden="true">📝</span> Publications</h2>
-        <ul>
-          <li>
-            <a href="https://doi.org/10.1145/3544549.3585759" target="_blank" rel="noopener noreferrer">
-              <strong>Pencil-E: Crafting Functional Electronics Using Pencils and Paper</strong>
-            </a><br />
-            Yiyang Li, Tianze Guo, <strong>Jiajun He</strong>, Jiazheng Yu, Hao Dong, Ting Zhang, Guanyun Wang<br />
-            <em>CHI Extended Abstracts 2023</em>
-          </li>
-        </ul>
-      </section>
+      <article class="work-item" data-group="publications" id="pencil-e">
+        <div class="copy">
+          <p class="meta">2023 · CHI Extended Abstracts</p>
+          <h3><a href="https://doi.org/10.1145/3544549.3585759">Pencil-E: Crafting Functional Electronics Using Pencils and Paper</a></h3>
+          <p class="authors">Yiyang Li, Tianze Guo, <strong>Jiajun He</strong>, Jiazheng Yu, Hao Dong, Ting Zhang, Guanyun Wang</p>
+          <div class="resources"><a href="https://doi.org/10.1145/3544549.3585759">DOI <span class="external" aria-hidden="true">↗</span></a> <a href="https://www.youtube.com/watch?v=TyNckolDxcs">Video <span class="external" aria-hidden="true">↗</span></a></div>
+        </div>
+        <a class="art" href="https://www.youtube.com/watch?v=TyNckolDxcs" aria-label="Watch the Pencil-E demonstration published by ACM SIGCHI">
+          <figure>
+            <div class="art-window pencil-window"><img src="assets/pencil-e-demo.jpg" alt="The Pencil-E team’s video shows a hand playing their paper MIDI controller."></div>
+            <figcaption>ACM SIGCHI demo <span aria-hidden="true">↗</span></figcaption>
+          </figure>
+        </a>
+      </article>
+      <article class="work-item text-item" data-group="projects" id="global-orders">
+        <div class="side-meta">Manuscript under review</div>
+        <div class="copy">
+          <h3>Learning Global Orders for Capacity-Constrained Routing</h3>
+          <p class="summary">A generate–compile–refine framework learns global service orders and converts them into feasible capacity-constrained routes.</p>
+        </div>
+      </article>
+      <article class="work-item text-item" data-group="projects" id="market-adaptation">
+        <div class="side-meta">Ongoing research</div>
+        <div class="copy">
+          <h3>Learning under Market Non-stationarity</h3>
+          <p class="summary">I study how predictive models can remain reliable as financial markets evolve across multiple time scales and undergo distribution shifts.</p>
+        </div>
+      </article>
+    </section>
 
-      <section class="section" aria-labelledby="education-heading">
-        <h2 id="education-heading"><span aria-hidden="true">📖</span> Education</h2>
-        <ul>
-          <li>
-            <em>2024.09 — 2027.06</em>: M.S. in Software Engineering,
-            Zhejiang University, College of Computer Science and Technology;
-            advised by <a href="https://person.zju.edu.cn/en/zgc" target="_blank" rel="noopener noreferrer">Prof. Guochuan Zhang</a>
-            in the <a href="https://www.algo-door.com/" target="_blank" rel="noopener noreferrer">Theory Group</a>.
-          </li>
-          <li>
-            <em>2020.09 — 2024.06</em>: B.S. in Computer Science and Technology,
-            Zhejiang University; Minor in Finance, Mixed Class, Chu Kochen Honors Program.
-            GPA: 3.9/4.0, Top 10%.
-          </li>
-        </ul>
-      </section>
+    <section class="section" id="background" aria-labelledby="background-title">
+      <div class="section-head"><h2 id="background-title">Background</h2></div>
+      <dl class="timeline">
+        <div><dt>Jun 2026 – present</dt><dd>Quantitative Research Intern · <a href="https://mxifund.com/en">Mengxi Investment</a> <span class="offer-note">(return offer received)</span><small>Cross-sectional stock prediction, meta-learning, domain generalization, and factor diagnostics.</small></dd></div>
+        <div><dt>Sep 2024 – Jun 2027 (expected)</dt><dd>M.S. student in the College of Computer Science and Technology at Zhejiang University<small><a href="https://www.algo-door.com/">Theory Group</a> · Advised by <a href="https://person.zju.edu.cn/en/zgc">Prof. Guochuan Zhang</a>.</small></dd></div>
+        <div><dt>Sep 2020 – Jun 2024</dt><dd>B.S. in Computer Science and Technology · Zhejiang University<small>Minor in Finance · Mixed Class, Chu Kochen Honors Program · GPA 3.9/4.0, top 10%.</small></dd></div>
+      </dl>
+      <details class="further">
+        <summary>Teaching</summary>
+        <dl class="timeline">
+          <div><dt>Fall–winter 2025–26</dt><dd>Teaching Assistant · Advanced Data Structure &amp; Algorithm Analysis<small>Zhejiang University · Prof. Lin Chen</small></dd></div>
+          <div><dt>Fall–winter 2024–25</dt><dd>Teaching Assistant · Advanced Data Structure &amp; Algorithm Analysis<small>Zhejiang University · Prof. Guochuan Zhang</small></dd></div>
+        </dl>
+      </details>
+      <details class="further">
+        <summary>Selected honors</summary>
+        <dl class="timeline">
+          <div><dt>2026</dt><dd>Runner-up, “Liangwen Cup” Statistical Modeling &amp; AI Prediction Challenge</dd></div>
+          <div><dt>2024</dt><dd>Outstanding Graduate, Zhejiang University</dd></div>
+          <div><dt>2022</dt><dd>National First Prize, China Undergraduate Mathematical Contest in Modeling</dd></div>
+          <div><dt>2018</dt><dd>First Prize, National Olympiad in Informatics in Provinces</dd></div>
+        </dl>
+      </details>
+    </section>
+    <footer><p>Jiajun He · December 2026</p><a href="#top">Back to top ↑</a></footer>
+  </main>
+  <dialog id="drift-film" class="film-dialog" aria-labelledby="film-title">
+    <div class="film-head">
+      <h2 id="film-title">DRIFT overview</h2>
+      <button type="button" id="close-drift-film" autofocus>Close</button>
+    </div>
+    <video controls playsinline preload="none" aria-label="HyperFlow’s DRIFT overview">
+      <source src="assets/drift-overview.mp4" type="video/mp4">
+      <source src="https://www.hyperflow.uk/DRIFT.mp4" type="video/mp4">
+      <a href="https://www.hyperflow.uk/DRIFT.mp4">Watch the video on HyperFlow</a>
+    </video>
+  </dialog>
+  <script>
+    const root = document.documentElement;
+    const themeSwitch = document.getElementById('theme-switch');
+    function setAppearance(theme) {
+      root.dataset.theme = theme;
+      const destination = theme === 'dark' ? 'Light' : 'Dark';
+      document.getElementById('theme-label').textContent = destination;
+      themeSwitch.setAttribute('aria-label', 'Switch to ' + destination.toLowerCase() + ' mode');
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#131619' : '#faf8f3';
+    }
+    setAppearance(root.dataset.theme);
+    themeSwitch.addEventListener('click', () => {
+      setAppearance(root.dataset.theme === 'light' ? 'dark' : 'light');
+      try { localStorage.setItem('jh-appearance', root.dataset.theme); } catch {}
+    });
 
-      <section class="section" aria-labelledby="teaching-heading">
-        <h2 id="teaching-heading"><span aria-hidden="true">👨‍🏫</span> Teaching</h2>
-        <ul>
-          <li>
-            <em>Fall–Winter 2025–2026</em>: Teaching Assistant,
-            <strong>Advanced Data Structure &amp; Algorithm Analysis</strong>,
-            Zhejiang University (Instructor: Prof. Lin Chen).
-          </li>
-          <li>
-            <em>Fall–Winter 2024–2025</em>: Teaching Assistant,
-            <strong>Advanced Data Structure &amp; Algorithm Analysis</strong>,
-            Zhejiang University (Instructor: Prof. Guochuan Zhang).
-          </li>
-        </ul>
-      </section>
+    const viewLinks = Array.from(document.querySelectorAll('[data-view]'));
+    const workItems = Array.from(document.querySelectorAll('[data-group]'));
+    function showView(view) {
+      for (const link of viewLinks) {
+        if (link.dataset.view === view) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      }
+      for (const item of workItems) {
+        item.hidden = view === 'selected' ? !item.hasAttribute('data-featured') : item.dataset.group !== view;
+      }
+    }
+    function viewForHash() {
+      const target = location.hash.slice(1);
+      const link = viewLinks.find(entry => entry.id === target);
+      if (link) return showView(link.dataset.view);
+      if (target === 'research') return showView('selected');
+      const requestedWork = workItems.find(entry => entry.id === target);
+      if (requestedWork) {
+        const wasHidden = requestedWork.hidden;
+        showView(requestedWork.dataset.group);
+        if (wasHidden) requestedWork.scrollIntoView({ block: 'start' });
+      }
+    }
+    showView('selected');
+    viewForHash();
+    window.addEventListener('hashchange', viewForHash);
 
-      <section class="section" aria-labelledby="honors-heading">
-        <h2 id="honors-heading"><span aria-hidden="true">🎖</span> Honors</h2>
-        <ul>
-          <li><em>2026</em>: Runner-up, “Liangwen Cup” Statistical Modeling &amp; AI Prediction Challenge.</li>
-          <li><em>2024</em>: Outstanding Graduate, Zhejiang University.</li>
-          <li><em>2022</em>: National First Prize, China Undergraduate Mathematical Contest in Modeling.</li>
-          <li><em>2018</em>: First Prize, National Olympiad in Informatics in Provinces.</li>
-        </ul>
-      </section>
-
-      <footer>
-        <p>Last updated August 2026.</p>
-      </footer>
-    </main>
-  </div>
+    const filmDialog = document.getElementById('drift-film');
+    if (typeof filmDialog.showModal === 'function') {
+      const filmLink = document.getElementById('open-drift-film');
+      const player = filmDialog.querySelector('video');
+      filmLink.setAttribute('aria-haspopup', 'dialog');
+      filmLink.setAttribute('aria-controls', filmDialog.id);
+      filmLink.addEventListener('click', event => {
+        if (event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        player.poster = filmLink.querySelector('img').src;
+        filmDialog.showModal();
+        player.play().catch(() => { /* Native controls remain available if playback requires another tap. */ });
+      });
+      document.getElementById('close-drift-film').addEventListener('click', () => filmDialog.close());
+      filmDialog.addEventListener('click', event => {
+        if (event.target === filmDialog) filmDialog.close();
+      });
+      filmDialog.addEventListener('close', () => player.pause());
+    }
+  </script>
 </body>
 </html>
