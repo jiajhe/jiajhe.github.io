@@ -56,7 +56,7 @@ h1, h2, h3 { font-family: var(--serif); }
   background: linear-gradient(90deg, currentColor 50%, transparent 50%);
 }
 .hero {
-  display: grid; grid-template-columns: minmax(0, 1fr) clamp(220px, 28vw, 300px); grid-template-areas: 'name photo' 'bio photo' 'links photo';
+  display: grid; grid-template-columns: minmax(0, 1fr) clamp(176px, 23.5vw, 240px); grid-template-areas: 'name photo' 'bio photo' 'links photo';
   column-gap: clamp(32px, 5vw, 64px); row-gap: 19px; align-items: center; padding: 57px 0 43px;
 }
 .identity { grid-area: name; }
@@ -138,14 +138,14 @@ footer a { text-decoration: none; }
 }
 @media (max-width: 780px) {
   .wrap { width: min(100% - 52px, 950px); }
-  .hero { grid-template-columns: minmax(0,1fr) clamp(186px, 29vw, 224px); column-gap: 26px; }
+  .hero { grid-template-columns: minmax(0,1fr) clamp(148px, 24vw, 184px); column-gap: 26px; }
   .work-item, .timeline > div { grid-template-columns: 148px minmax(0, 1fr); column-gap: 23px; }
   .art figcaption { padding-inline: 6px; }
   h3 { font-size: 24px; }
 }
 @media (max-width: 640px) {
   .hero {
-    grid-template-columns: minmax(0, 1fr) clamp(118px, 37vw, 168px);
+    grid-template-columns: minmax(0, 1fr) clamp(100px, 31vw, 136px);
     grid-template-areas: 'name photo' 'bio bio' 'links links';
     gap: 20px 14px;
   }
