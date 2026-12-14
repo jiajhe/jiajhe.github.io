@@ -7,13 +7,13 @@
 }
 :root {
   color-scheme: light;
-  --paper: #faf8f3;
-  --ink: #242622;
-  --muted: #575d56;
-  --accent: #834731;
-  --line: #d6d5cb;
-  --faint-line: #e3e1d8;
-  --panel: #f3f0e8;
+  --paper: #fcfdff;
+  --ink: #3e5061;
+  --muted: #607386;
+  --accent: #40769e;
+  --line: #dce8f2;
+  --faint-line: #e9f0f6;
+  --panel: #f3f8fd;
   --serif: 'STIX Two Text', Georgia, 'Times New Roman', serif;
   --sans: Inter, 'Segoe UI', Arial, sans-serif;
 }

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf8f3">
+  <meta name="theme-color" content="#fcfdff">
   <meta name="author" content="Jiajun He">
   <meta name="description" content="Jiajun He is an M.S. student in the College of Computer Science and Technology at Zhejiang University. His research spans learning theory, interpretable models for changing financial markets, and approximation algorithms.">
   <title>Jiajun He</title>
@@ -15,7 +15,7 @@
   </script>
   <link rel="icon" type="image/x-icon" sizes="16x16 32x32 48x48" href="favicon.ico?v=jeju-sea">
   <link rel="icon" type="image/svg+xml" sizes="any" href="assets/jiajun-he-mark.svg?v=jeju-sea">
-  <link rel="stylesheet" href="assets/style.css?v=5">
+  <link rel="stylesheet" href="assets/style.css?v=6-cloud">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -175,7 +175,7 @@
       const destination = theme === 'dark' ? 'Light' : 'Dark';
       document.getElementById('theme-label').textContent = destination;
       themeSwitch.setAttribute('aria-label', 'Switch to ' + destination.toLowerCase() + ' mode');
-      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#131619' : '#faf8f3';
+      document.querySelector('meta[name="theme-color"]').content = theme === 'dark' ? '#131619' : '#fcfdff';
     }
     setAppearance(root.dataset.theme);
     themeSwitch.addEventListener('click', () => {
